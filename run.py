@@ -7,7 +7,7 @@ load_dotenv()
 def main():
   """启动AiMenu API服务"""
 
-  print("🍽️ AiMenu 智能点餐系统 v2.0")
+  print("🍽️ Agent v2.0")
   print("=" * 50)
 
   print("✅ 环境配置检查通过")
